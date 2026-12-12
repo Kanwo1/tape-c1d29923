@@ -14,7 +14,7 @@ async function show(){
  const status=document.getElementById('status')
  if(location.hash.length!==44){status.textContent='Открой полную ссылку на кассету.';return}
  try{
- const res=await fetch('page.bin?v=sync4')
+ const res=await fetch('page.bin?v=wish5')
  if(!res.ok)throw Error('offline')
  const source=new TextDecoder().decode(await unpack(await res.arrayBuffer()))
  document.open()
